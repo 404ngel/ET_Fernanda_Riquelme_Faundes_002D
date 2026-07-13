@@ -45,6 +45,7 @@ def validar_unidades(unidades):
     return True
 
 def agregar(codigo, nombre, categoria, talla, color, material, unisex, unidades, precio):
+    
     return 11
 
 
@@ -93,9 +94,30 @@ def buscar_prenda(prenda, lista_prendas, ropa):
         return
     total = 0
     for codigo in lista_prendas.keys():
-        lista = ropa[lista_prendas]
+        lista = ropa[codigo]
         if lista[1] == prenda:
-            lista_2[2] 
+            lista_2 = ropa[]
+            total += int(lista2[1])
+        if total == 0:
+            return "error"
+        return total
+
+def buscar_precio(p_min, p_max, prenda, lista_prendas, ropa):
+    lista = []
+    try:
+        p_min = int(p_min)
+        p_max = int (p_max)
+    except ValueError:
+        return 1
+    if p_min < p_max:
+        return 2
+    for codigo in lista_prendas.keys():
+        lista = lista_prendas[codigo]
+        if p_min <= int(lista[0]):
+    if lista = 
+
+
+
 
 
 
@@ -113,12 +135,26 @@ def main():
         match op:
 
             case 1:
-                continue
+                categoria = str(input("Ingrese la categoria a buscar: "))
+                resultado = buscar_prenda(prenda, lista_prendas, ropa):
+                match resultado:
+                    case 1:
+                        continue
+                    
+                    case "error":
+                        print("No se encontro la categoria.")
+
+                    case _:
+                        for elemento in resultado:
+                            print(elemento)
+
             case 2:
                 continue
+
+
+
             case 3:
                 agregar = validar_agregar_prenda()
-                
                 match agregar:
                     case 1:
                         print("El codigo no puede estar vacio")
@@ -153,12 +189,20 @@ def main():
                     case 11:
                         
                         print("Prenda agregada")
+
+
             case 4:
                 continue
+
+
             case 5:
                 continue
+
+
             case 6:
                 print("Saliendo. . .")
                 break
+
             case _:
                 print("Ingrese una opcion valida")
+main()
